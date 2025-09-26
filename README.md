@@ -1,5 +1,4 @@
 # Granville_Graphrag
-# Graphrag_Granville
 # Real-Time Graph Recommendation Engine
 
 This project is a real-time recommendation system that suggests user connections based on shared professional and personal attributes. It leverages the power of graph databases with Neo4j and is designed to eventually integrate GraphRAG for advanced, context-aware recommendations.
