@@ -6,9 +6,9 @@ from watchdog.observers import Observer
 from watchdog.events import FileSystemEventHandler
 
 # --- Database Connection Details ---
-URI = "bolt://localhost:7687"
-AUTH = ("neo4j", "start123")
-PROJECT_FOLDER = r"D:\neo4j"
+URI = "bolt+s://<instance>.databases.neo4j.io"
+AUTH = ("neo4j", "cloud password here")
+PROJECT_FOLDER = r"location/of/granville_graphrag"
 INPUT_FILE = os.path.join(PROJECT_FOLDER, "a.json")
 OUTPUT_FILE = os.path.join(PROJECT_FOLDER, "b.json")
 
@@ -19,7 +19,7 @@ def add_user_to_graph(tx, user_data):
     consistent matching for better recommendations.
     """
     query = """
-    // Create the User node and set its properties
+    // Create the User node and set its propertihttps://console.neo4j.ioes
     MERGE (u:User {userId: $user_id})
     SET 
         u.bio = $bio,
