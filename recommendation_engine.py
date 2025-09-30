@@ -6,9 +6,9 @@ from watchdog.observers import Observer
 from watchdog.events import FileSystemEventHandler
 
 # --- Database Connection Details ---
-URI = "bolt://localhost:7687"
-AUTH = ("neo4j", "start123")
-PROJECT_FOLDER = r"D:\neo4j"
+URI = "neo4j+s://e6144976.databases.neo4j.io"
+AUTH = ("neo4j", "k1JnpFCX2B99Ena90Q1gZe5UZPk5HUlvr_USXq_0DNc")
+PROJECT_FOLDER = r"C:\Users\Anirudh31\Desktop\GraphRag\Granville_Graphrag"
 INPUT_FILE = os.path.join(PROJECT_FOLDER, "a.json")
 OUTPUT_FILE = os.path.join(PROJECT_FOLDER, "b.json")
 
