@@ -19,7 +19,7 @@ def add_user_to_graph(tx, user_data):
     consistent matching for better recommendations.
     """
     query = """
-    // Create the User node and set its properties
+    // Create the User node and set its propertihttps://console.neo4j.ioes
     MERGE (u:User {userId: $user_id})
     SET 
         u.bio = $bio,
